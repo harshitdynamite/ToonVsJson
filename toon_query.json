@@ -1,0 +1,11 @@
+employees[10]{id,name,role,department,salary}:
+  1,Alice,Engineer,Platform,120000
+  2,Bob,Designer,UX,95000
+  3,Charlie,Product Manager,Product,130000
+  4,Dana,QA Engineer,Engineering,90000
+  5,Eve,Engineer,AI,150000
+  6,Frank,Sales Lead,Sales,110000
+  7,Grace,HR Manager,HR,100000
+  8,Heidi,DevOps Engineer,Infra,125000
+  9,Ivan,Engineer,Backend,115000
+  10,Judy,Data Scientist,AI,140000

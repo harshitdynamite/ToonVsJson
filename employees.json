@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Alice", "role": "Engineer", "department": "Platform", "salary": 120000 },
+  { "id": 2, "name": "Bob", "role": "Designer", "department": "UX", "salary": 95000 },
+  { "id": 3, "name": "Charlie", "role": "Product Manager", "department": "Product", "salary": 130000 },
+  { "id": 4, "name": "Dana", "role": "QA Engineer", "department": "Engineering", "salary": 90000 },
+  { "id": 5, "name": "Eve", "role": "Engineer", "department": "AI", "salary": 150000 },
+  { "id": 6, "name": "Frank", "role": "Sales Lead", "department": "Sales", "salary": 110000 },
+  { "id": 7, "name": "Grace", "role": "HR Manager", "department": "HR", "salary": 100000 },
+  { "id": 8, "name": "Heidi", "role": "DevOps Engineer", "department": "Infra", "salary": 125000 },
+  { "id": 9, "name": "Ivan", "role": "Engineer", "department": "Backend", "salary": 115000 },
+  { "id": 10, "name": "Judy", "role": "Data Scientist", "department": "AI", "salary": 140000 }
+]
